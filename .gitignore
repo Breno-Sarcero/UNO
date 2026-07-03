@@ -19,7 +19,9 @@ __pycache__/
 # Modelos e artefatos pesados (LLM, STT, TTS) — não versionar binários grandes
 *.gguf
 *.onnx
+*.onnx.json
 *.bin
+models/
 
 # IDE / OS
 .vscode/
