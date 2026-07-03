@@ -1,0 +1,31 @@
+# Segredos e configuração local
+.env
+.env.*
+*.key
+*.pem
+
+# Dependências
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Bancos de dados locais
+*.sqlite
+*.sqlite3
+*.db
+
+# Modelos e artefatos pesados (LLM, STT, TTS) — não versionar binários grandes
+*.gguf
+*.onnx
+*.bin
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Anotação pessoal de planejamento — não é conteúdo público
+CONTEXT.md
